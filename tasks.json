@@ -1,0 +1,72 @@
+[
+  {
+    "id": 7,
+    "title": "Complete project documentation",
+    "description": "Write comprehensive documentation for the new feature",
+    "category": "Work",
+    "priority": "High",
+    "completed": false,
+    "createdDate": "2025-12-25T16:13:06.381782",
+    "completedDate": null
+  },
+  {
+    "id": 8,
+    "title": "Buy groceries",
+    "description": "Get milk, bread, eggs, and vegetables",
+    "category": "Shopping",
+    "priority": "Medium",
+    "completed": false,
+    "createdDate": "2025-12-25T16:13:06.381790",
+    "completedDate": null
+  },
+  {
+    "id": 9,
+    "title": "Morning workout",
+    "description": "30 minutes of cardio",
+    "category": "Health",
+    "priority": "Low",
+    "completed": true,
+    "createdDate": "2025-12-25T16:13:06.381793",
+    "completedDate": "2025-12-25T16:15:54.737556"
+  },
+  {
+    "id": 10,
+    "title": "Review code changes",
+    "description": "Review pull requests from team members",
+    "category": "Work",
+    "priority": "Medium",
+    "completed": false,
+    "createdDate": "2025-12-25T16:13:06.381795",
+    "completedDate": null
+  },
+  {
+    "id": 11,
+    "title": "Call dentist",
+    "description": "Schedule annual dental checkup",
+    "category": "Health",
+    "priority": "High",
+    "completed": true,
+    "createdDate": "2025-12-25T16:13:06.381797",
+    "completedDate": "2025-12-25T16:16:38.045615"
+  },
+  {
+    "id": 12,
+    "title": "Learn Java Swing",
+    "description": "Study advanced Swing components and layouts",
+    "category": "Education",
+    "priority": "Low",
+    "completed": false,
+    "createdDate": "2025-12-25T16:13:06.381800",
+    "completedDate": null
+  },
+  {
+    "id": 13,
+    "title": "Gym",
+    "description": "Strength Training",
+    "category": "Health",
+    "priority": "Medium",
+    "completed": false,
+    "createdDate": "2025-12-25T16:20:31.722340",
+    "completedDate": null
+  }
+]
